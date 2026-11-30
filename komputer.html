@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Specyfikacja komputera</title>
+    <link rel="stylesheet" href="styl.css" type="text/css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            color: #131B2B;
+            line-height: 1.5;
+        }
+
+        #header {
+            padding: 14px 12px;
+        }
+
+        #header h1 {
+            margin: 8px 0;
+        }
+
+        main {
+            width: min(900px, calc(100% - 32px));
+            margin: 30px auto;
+        }
+
+        h2 {
+            margin: 30px 0 12px;
+        }
+
+        table {
+            background-color: #E2FFF4;
+            border: 2px solid #131B2B;
+        }
+
+        td:first-child {
+            width: 32%;
+        }
+
+        .uwaga {
+            margin-top: 20px;
+            padding: 12px 16px;
+            background-color: #E2FFF4;
+            border-left: 4px solid #2F4A63;
+        }
+
+        li {
+            margin-bottom: 12px;
+        }
+
+        a {
+            color: #2F4A63;
+        }
+
+        #footer {
+            margin-top: 40px;
+            padding: 8px 12px;
+        }
+
+        @media (max-width: 600px) {
+            main {
+                width: calc(100% - 20px);
+                margin: 20px auto;
+            }
+
+            td {
+                padding: 8px;
+            }
+
+            td:first-child {
+                width: 38%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header id="header">
+        <h1>Specyfikacja komputera</h1>
+        <a href="index.html">Powrót do strony głównej</a>
+    </header>
+
+    <main>
+        <section>
+            <h2>Podzespoły</h2>
+            <table>
+                <tbody>
+                    <tr>
+                        <td>Procesor</td>
+                        <td>Intel Core i5-14500</td>
+                    </tr>
+                    <tr>
+                        <td>Płyta główna</td>
+                        <td>MSI PRO B760-P DDR4 II</td>
+                    </tr>
+                    <tr>
+                        <td>Pamięć RAM</td>
+                        <td>32 GB DDR4</td>
+                    </tr>
+                    <tr>
+                        <td>Karta graficzna</td>
+                        <td>NVIDIA GeForce RTX 3060</td>
+                    </tr>
+                    <tr>
+                        <td>Grafika zintegrowana</td>
+                        <td>Intel UHD Graphics 770</td>
+                    </tr>
+                    <tr>
+                        <td>Dysk</td>
+                        <td>Lexar SSD NM710 1 TB, M.2 NVMe</td>
+                    </tr>
+                    <tr>
+                        <td>Karta sieciowa</td>
+                        <td>Realtek Gaming 2.5GbE</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Urządzenia peryferyjne</h2>
+            <table>
+                <tbody>
+                    <tr>
+                        <td>Monitor</td>
+                        <td>iiyama Black Hawk G-Master G2445HSU</td>
+                    </tr>
+                    <tr>
+                        <td>Klawiatura</td>
+                        <td>Logitech K120</td>
+                    </tr>
+                    <tr>
+                        <td>Mysz</td>
+                        <td>Logitech M90</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Co można ulepszyć?</h2>
+            <ul>
+                <li>
+                    <strong>Karta graficzna:</strong> wymiana RTX 3060 może dać największy wzrost wydajności w grach i programach 3D. Przed zakupem trzeba sprawdzić moc i złącza zasilacza oraz miejsce w obudowie.
+                </li>
+                <li>
+                    <strong>Dysk:</strong> obecny SSD ma pojemność 1 TB. Płyta główna ma dwa gniazda M.2, więc można dołożyć drugi dysk NVMe, o ile jedno gniazdo jest wolne.
+                </li>
+                <li>
+                    <strong>Pamięć RAM:</strong> 32 GB wystarcza do większości codziennych zadań i gier. Do pracy z dużymi projektami, montażu wideo lub maszyn wirtualnych można rozważyć 64 GB. Płyta obsługuje do 128 GB DDR4.
+                </li>
+                <li>
+                    <strong>Procesor:</strong> Intel Core i5-14500 jest nadal wydajnym procesorem. Jego wymiana nie powinna być priorytetem. Płyta obsługuje procesory Intel Core 12., 13. i 14. generacji.
+                </li>
+            </ul>
+        </section>
+
+        <p class="uwaga">
+            W dostępnych danych nie ma modelu zasilacza, obudowy ani chłodzenia procesora. Przed wymianą karty graficznej lub procesora trzeba sprawdzić te elementy, żeby dobrać zgodne części.
+        </p>
+
+        <p>
+            Szczegóły dotyczące płyty głównej: <a href="https://www.msi.com/Motherboard/PRO-B760-P-DDR4-II/Specification" target="_blank" rel="noopener noreferrer">specyfikacja MSI PRO B760-P DDR4 II</a>.
+        </p>
+    </main>
+
+    <footer id="footer">
+        <p>Wykonane przez: Kacpra Brezę oraz Łukasza Drozdowskiego</p>
+    </footer>
+</body>
+</html>
