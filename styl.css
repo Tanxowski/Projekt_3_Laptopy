@@ -4,6 +4,13 @@ body {
 	font-weight: 400;
 	font-style: normal;
 }
+main {
+	display: block;
+	border: 1px solid black;
+	margin: auto;
+	width: 80%;
+	padding: 10px;
+}
 #header {
 	text-align: center;
 	background-color: #E2FFF4;
@@ -50,14 +57,14 @@ td:nth-of-type(1) {
 	background-color: lightgray;
 	border-right: 1px black solid;
 	border-left: 1px black solid;
-	height: 463px;
+	height: 63px;
 }
 .szary-top {
 	background-color: lightgray;
 	border-right: 1px black solid;
 	border-left: 1px black solid;
 	border-top: 1px black solid;
-	height: 463px;
+	height: 63px;
 	font-size: 100px;
 }
 #referat {
