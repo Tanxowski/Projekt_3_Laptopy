@@ -1,14 +1,229 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="pl">
 <head>
-    <meta charset="utf-8" />
-    <title>Laptop dla grafika</title>
-	<link rel="stylesheet" href="styl.css" type="text/css">
-	<link rel="icon" type="image/png" href="favicon.png">
-	<script src="skrypt.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Referat: laptop dla grafika</title>
+    <link rel="stylesheet" href="styl.css" type="text/css">
+    <link rel="icon" type="image/png" href="favicon.png">
 </head>
-<body>
-    <div id="text-container"></div>
+<body class="referat">
+    <header id="header">
+        <h1>Referat: Apple MacBook Pro M6 dla grafika</h1>
+        <p>Zalety i wady laptopa Apple w pracy artysty komputerowego</p>
+        <a href="index.html">Powrót do strony głównej</a>
+    </header>
+
+    <main>
+        <p class="lead">
+            Apple MacBook Pro M6 (32 GB RAM, dysk 2 TB) to najnowsza propozycja Apple o wysokiej wydajności.
+            Kosztuje 14 999 zł i jest najdroższym z trzech porównywanych laptopów, ale oferuje
+            najlepszy wyświetlacz, najdłuższy czas pracy na baterii i najwyższą wydajność jednego wątku procesora.
+        </p>
+
+        <!--
+        <nav class="spis" aria-label="Spis treści">
+            <strong>Spis treści</strong>
+            <ol>
+                <li><a href="#liczby">Najważniejsze liczby</a></li>
+                <li><a href="#wyswietlacz">Wyświetlacz</a></li>
+                <li><a href="#wydajnosc">Wydajność procesora</a></li>
+                <li><a href="#bateria">Bateria i mobilność</a></li>
+                <li><a href="#ekosystem">System macOS i ekosystem Apple</a></li>
+                <li><a href="#pamiec">Pamięć dyskowa i RAM</a></li>
+                <li><a href="#grafika">Karta graficzna</a></li>
+                <li><a href="#porownanie">Porównanie z konkurencją</a></li>
+                <li><a href="#plusy">Zalety i wady</a></li>
+                <li><a href="#podsumowanie">Podsumowanie</a></li>
+            </ol>
+        </nav>
+        -->
+        <section id="liczby">
+            <h2>Najważniejsze liczby</h2>
+            <div class="kafelki">
+                <div class="kafelek"><strong>14 999 zł</strong><span>cena (najwyższa w zestawieniu)</span></div>
+                <div class="kafelek"><strong>3024 × 1964</strong><span>rozdzielczość ekranu</span></div>
+                <div class="kafelek"><strong>1000 cd/m²</strong><span>jasność ekranu</span></div>
+                <div class="kafelek"><strong>do 24 godz.</strong><span>pracy na baterii</span></div>
+                <div class="kafelek"><strong>2 TB</strong><span>pamięci dyskowej SSD</span></div>
+                <div class="kafelek"><strong>6414</strong><span>wynik jednego wątku (najlepszy)</span></div>
+            </div>
+        </section>
+
+        <section id="wyswietlacz">
+            <h2>Wyświetlacz</h2>
+            <p>
+                Największą zaletą MacBooka Pro jest ekran Liquid Retina XDR opracowany przez Apple.
+                To błyszczący wyświetlacz mini-LED o rozdzielczości 3024 × 1964 i jasności do 1000 cd/m².
+                Jest to najlepszy ekran spośród porównywanych laptopów, ponieważ konkurenci mają
+                matowe matryce IPS o rozdzielczości 2560 × 1600 i jasności 500 cd/m².
+            </p>
+            <p>
+                Wyższa rozdzielczość pozwala dokładniej odwzorować szczegóły obrazów, co jest bardzo
+                przydatne przy pracy nad grafiką 2D, np. w programach do ilustracji, retuszu zdjęć czy projektowania.
+                Ekran jest też najmniejszy w zestawieniu (14,2″), więc laptop jest łatwiejszy w transporcie
+                i lepiej sprawdza się w codziennym użyciu, kiedy liczy się swoboda przenoszenia.
+            </p>
+            <p class="uwaga">
+                <strong>Uwaga:</strong> ekran błyszczący ma lepszy kontrast, ale odbija światło,
+                więc w mocno nasłonecznionym pomieszczeniu wysoka jasność jest bardzo pomocna.
+                Odświeżanie wynosi tylko 120 Hz, podczas gdy konkurenci oferują 240 Hz.
+                Dla grafika to zwykle nie problem, natomiast jest to słabsza strona laptopa przy grach.
+            </p>
+        </section>
+
+        <section id="wydajnosc">
+            <h2>Wydajność procesora</h2>
+            <p>
+                Procesor Apple M6 zdobył najwyższy wynik jednego wątku (6414 punktów).
+                Przekłada się to na płynną pracę w większości programów graficznych, ponieważ wiele
+                operacji, takich jak obsługa interfejsu czy nakładanie filtrów, korzysta głównie z pojedynczych rdzeni.
+                W teście wielowątkowym Apple (35 746) jest drugi, za HyperX OMEN MAX (38 930),
+                a przed ASUS TUF Gaming A18 (27 923).
+            </p>
+
+            <div class="wykres">
+                <h3>Wynik jednego wątku (więcej = lepiej)</h3>
+                <div class="wiersz"><span>Apple M6</span><div class="slupek"><i class="apple" style="width:100%"></i></div><b>6414</b></div>
+                <div class="wiersz"><span>HyperX OMEN</span><div class="slupek"><i style="width:67%"></i></div><b>4302</b></div>
+                <div class="wiersz"><span>ASUS TUF</span><div class="slupek"><i style="width:58%"></i></div><b>3722</b></div>
+
+                <h3>Wynik wielowątkowy (więcej = lepiej)</h3>
+                <div class="wiersz"><span>HyperX OMEN</span><div class="slupek"><i style="width:100%"></i></div><b>38930</b></div>
+                <div class="wiersz"><span>Apple M6</span><div class="slupek"><i class="apple" style="width:92%"></i></div><b>35746</b></div>
+                <div class="wiersz"><span>ASUS TUF</span><div class="slupek"><i style="width:72%"></i></div><b>27923</b></div>
+                <p class="podpis">Długość słupków jest proporcjonalna do najlepszego wyniku w danej kategorii.</p>
+            </div>
+        </section>
+
+        <section id="bateria">
+            <h2>Bateria i mobilność</h2>
+            <p>
+                MacBook Pro oferuje do 24 godzin pracy na baterii, co jest wynikiem wyraźnie lepszym od
+                konkurencji (ASUS: ok. 10–13 godzin, HyperX: maksymalnie 10 godzin). Jest to bardzo
+                przydatne wszędzie tam, gdzie nie ma możliwości podłączenia laptopa do prądu,
+                np. w podróży, na uczelni lub podczas pracy w terenie.
+            </p>
+            <p>
+                Pozostałe laptopy, takie jak ASUS TUF Gaming A18, są nastawione na bardzo wysoką wydajność
+                graficzną, potrzebną szczególnie przy pracy nad grafiką 3D. Mają więc znacznie
+                większe zapotrzebowanie na energię, a ich czas pracy na baterii jest o wiele krótszy.
+            </p>
+        </section>
+
+        <section id="ekosystem">
+            <h2>System macOS i ekosystem Apple</h2>
+            <p>
+                Laptop działa pod kontrolą systemu macOS, który jest dobrze zoptymalizowany pod
+                sprzęt Apple. Dużym ułatwieniem jest też prosta współpraca z innymi urządzeniami tej firmy.
+                Osoba, która ma iPhone’a, może łatwo połączyć go z MacBookiem, np. przesyłać zdjęcia i pliki
+                lub korzystać z telefonu do pracy z komputerem.
+            </p>
+        </section>
+
+        <section id="pamiec">
+            <h2>Pamięć dyskowa i RAM</h2>
+            <p>
+                MacBook ma najpojemniejszy dysk w zestawieniu: 2000 GB SSD PCIe, czyli więcej niż
+                1512 GB w ASUS-ie (512 GB + 1000 GB) i 1024 GB w HyperX. Duża pamięć jest ważna dla grafika,
+                ponieważ pliki projektów, zdjęcia w wysokiej rozdzielczości i biblioteki zasobów zajmują dużo miejsca.
+            </p>
+            <p class="uwaga">
+                <strong>Uwaga:</strong> dysk jest wlutowany, więc nie można go później wymienić ani rozbudować.
+                Pamięci RAM jest 32 GB, czyli mniej niż 64 GB w ASUS-ie, ale więcej niż w przypadku
+                standardowych laptopów biurowych.
+            </p>
+        </section>
+
+        <section id="grafika">
+            <h2>Karta graficzna</h2>
+            <p>
+                Najsłabszą stroną MacBooka jest układ graficzny. Laptop nie ma dedykowanej karty graficznej,
+                co odróżnia go od pozostałych, wyposażonych w NVIDIA GeForce RTX (RTX 5060 w ASUS-ie
+                i RTX 5070 Ti w HyperX). Grafika jest zintegrowana z procesorem, dlatego w tabeli porównawczej
+                nie ma dla niej wyniku G3D.
+            </p>
+            <p>
+                Dla grafika 2D nie jest to duży problem, ale przy ciężkim renderowaniu scen 3D
+                oraz w grach laptopy z kartami RTX będą znacznie mocniejsze.
+            </p>
+        </section>
+
+        <!--
+        <section id="porownanie">
+            <h2>Porównanie z konkurencją</h2>
+            <div class="tabela-przewijana">
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Cecha</th>
+                            <th>Apple MacBook Pro M6</th>
+                            <th>ASUS TUF Gaming A18</th>
+                            <th>HyperX OMEN MAX 16</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Cena</td><td>14 999 zł</td><td>14 199 zł</td><td>14 799 zł</td></tr>
+                        <tr><td>Rozdzielczość</td><td><a class="wybor">3024 × 1964</a></td><td>2560 × 1600</td><td>2560 × 1600</td></tr>
+                        <tr><td>Przekątna</td><td>14,2″</td><td>18″</td><td>16″</td></tr>
+                        <tr><td>Odświeżanie</td><td>120 Hz</td><td>240 Hz</td><td>240 Hz</td></tr>
+                        <tr><td>Jasność</td><td><a class="wybor">1000 cd/m²</a></td><td>500 cd/m²</td><td>500 cd/m²</td></tr>
+                        <tr><td>Bateria</td><td><a class="wybor">do 24 godz.</a></td><td>ok. 10–13 godz.</td><td>max 10 godz.</td></tr>
+                        <tr><td>Dysk</td><td><a class="wybor">2000 GB</a></td><td>1512 GB</td><td>1024 GB</td></tr>
+                        <tr><td>RAM</td><td>32 GB</td><td>64 GB</td><td>40 GB</td></tr>
+                        <tr><td>Karta graficzna</td><td>zintegrowana</td><td>RTX 5060</td><td>RTX 5070 Ti</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="podpis">Wyróżnione pola oznaczają najlepszy wynik w danej kategorii. Dane pochodzą z tabeli porównawczej na stronie głównej.</p>
+        </section>
+        -->
+        <section id="plusy">
+            <h2>Zalety i wady</h2>
+            <div class="plusy-minusy">
+                <div class="plusy">
+                    <h3>Zalety</h3>
+                    <ul>
+                        <li>najlepszy wyświetlacz i najwyższa rozdzielczość</li>
+                        <li>najwyższa jasność ekranu (1000 cd/m²)</li>
+                        <li>najlepszy wynik jednego wątku procesora</li>
+                        <li>najdłuższa praca na baterii (do 24 godz.)</li>
+                        <li>największa pojemność dysku (2 TB)</li>
+                        <li>mała przekątna i łatwość transportu</li>
+                        <li>macOS i łatwe połączenie z telefonem Apple</li>
+                    </ul>
+                </div>
+                <div class="minusy">
+                    <h3>Wady</h3>
+                    <ul>
+                        <li>najwyższa cena w zestawieniu</li>
+                        <li>brak dedykowanej karty graficznej</li>
+                        <li>niższa częstotliwość odświeżania (120 Hz)</li>
+                        <li>najmniejsza przekątna ekranu (14,2″)</li>
+                        <li>wlutowany dysk, którego nie da się wymienić</li>
+                        <li>mniej RAM-u niż w ASUS-ie (32 GB wobec 64 GB)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="podsumowanie">
+            <h2>Podsumowanie</h2>
+            <p>
+                Apple MacBook Pro M6 jest najlepszym wyborem dla grafika 2D, ilustratora i osoby, która dużo pracuje
+                w podróży. Zapewnia najlepszy ekran, najdłuższy czas pracy na baterii i bardzo szybki procesor.
+                Jeśli jednak ktoś pracuje głównie w grafice 3D lub gra w gry, powinien rozważyć ASUS-a albo
+                HyperX-a, ponieważ mają mocne karty graficzne RTX, a ASUS jest przy tym tańszy.
+            </p>
+            <p>
+                Cena 14 999 zł jest najwyższa w zestawieniu, ale wynika z jakości ekranu i długiego czasu pracy bez ładowania.
+            </p>
+            <p><a href="index.html">Powrót do strony głównej</a></p>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <p>Wykonane przez: Kacpra Brezę oraz Łukasza Drozdowskiego</p>
+    </footer>
 </body>
 </html>

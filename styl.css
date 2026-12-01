@@ -72,19 +72,6 @@ td:nth-of-type(1) {
     align-items: center;
 }
 
-#text-container {
-    width: 80%;
-    max-width: 800px;
-
-    margin: 40px auto;
-
-    color:slateblue;
-    font-family: Arial, sans-serif;
-    font-size: 18px;
-
-    white-space: pre-wrap;
-}
-
 #footer {
 	text-align: center;
 	background-color: #E2FFF4;
@@ -260,3 +247,434 @@ main {
 }
 
 /*Tutaj konczy sie AI kod WEE-WOO*/
+
+
+/* ===================== STRONA REFERATU (referat.html) =====================
+   Wszystkie style są ograniczone do body.referat, więc nie wpływają
+   na index.html ani komputer.html. */
+
+body.referat * { box-sizing: border-box; }
+
+body.referat {
+	margin: 0;
+	color: #131B2B;
+	line-height: 1.6;
+}
+
+body.referat #header {
+	padding: 14px 12px;
+}
+
+body.referat #header h1 {
+	margin: 8px 0 4px;
+}
+
+body.referat #header p {
+	margin: 4px 0 8px;
+}
+
+body.referat main {
+	width: min(900px, calc(100% - 32px));
+	margin: 30px auto;
+	padding: 0;
+}
+
+body.referat h2 {
+	margin: 40px 0 12px;
+	padding-bottom: 6px;
+	border-bottom: 3px solid #2F4A63;
+}
+
+body.referat h3 {
+	margin: 20px 0 8px;
+	color: #2F4A63;
+}
+
+body.referat a {
+	color: #2F4A63;
+}
+
+body.referat section {
+	scroll-margin-top: 12px;
+}
+
+/* Wstęp i spis treści */
+body.referat .lead {
+	font-size: 1.15em;
+	padding: 14px 18px;
+	background-color: #E2FFF4;
+	border-left: 4px solid #2F4A63;
+}
+
+body.referat .spis {
+	background-color: #E2FFF4;
+	border: 2px solid #131B2B;
+	padding: 12px 20px;
+}
+
+body.referat .spis ol {
+	margin: 6px 0;
+	columns: 2;
+	column-gap: 30px;
+}
+
+body.referat .spis li {
+	margin-bottom: 4px;
+}
+
+/* Kafelki z liczbami */
+body.referat .kafelki {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 14px;
+	margin: 18px 0;
+}
+
+body.referat .kafelek {
+	background-color: #E2FFF4;
+	border: 2px solid #131B2B;
+	padding: 14px 10px;
+	text-align: center;
+}
+
+body.referat .kafelek strong {
+	display: block;
+	font-size: 1.7em;
+	color: #2F4A63;
+}
+
+body.referat .kafelek span {
+	font-size: 0.95em;
+}
+
+/* Tabele */
+body.referat table {
+	background-color: #E2FFF4;
+	border: 2px solid #131B2B;
+}
+
+body.referat th {
+	padding: 10px 8px;
+	background-color: #2F4A63;
+	color: white;
+}
+
+body.referat td {
+	padding: 10px 12px;
+}
+
+body.referat .tabela-przewijana {
+	overflow-x: auto;
+}
+
+body.referat .tabela-przewijana table {
+	min-width: 560px;
+}
+
+body.referat figcaption,
+body.referat .podpis {
+	font-size: 0.9em;
+	margin-top: 6px;
+}
+
+/* Wykresy słupkowe (czysty CSS) */
+body.referat .wykres {
+	background-color: #E2FFF4;
+	border: 2px solid #131B2B;
+	padding: 12px 18px 18px;
+	margin: 18px 0;
+}
+
+body.referat .wykres h3 {
+	margin-top: 8px;
+}
+
+body.referat .wiersz {
+	display: grid;
+	grid-template-columns: 110px 1fr 60px;
+	align-items: center;
+	gap: 10px;
+	margin: 8px 0;
+}
+
+body.referat .slupek {
+	height: 22px;
+	background-color: #CFEAE0;
+	border: 1px solid #131B2B;
+}
+
+body.referat .slupek i {
+	display: block;
+	height: 100%;
+	background-color: #8FA6BA;
+}
+
+body.referat .slupek i.apple {
+	background-color: #2F4A63;
+}
+
+body.referat .wiersz b {
+	text-align: right;
+}
+
+/* Plusy i minusy */
+body.referat .plusy-minusy {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 16px;
+}
+
+body.referat .plusy-minusy > div {
+	background-color: #E2FFF4;
+	border: 2px solid #131B2B;
+	padding: 4px 18px 10px;
+}
+
+body.referat .plusy { border-top: 8px solid #2F4A63; }
+body.referat .minusy { border-top: 8px solid #8d0000; }
+
+body.referat .plusy-minusy li {
+	margin-bottom: 8px;
+}
+
+/* Ramka z uwagą */
+body.referat .uwaga {
+	margin-top: 20px;
+	padding: 12px 16px;
+	background-color: #E2FFF4;
+	border-left: 4px solid #2F4A63;
+}
+
+body.referat li {
+	margin-bottom: 8px;
+}
+
+body.referat #footer {
+	margin-top: 40px;
+	padding: 8px 12px;
+}
+
+@media (max-width: 700px) {
+	body.referat main {
+		width: calc(100% - 20px);
+		margin: 20px auto;
+	}
+
+	body.referat .kafelki,
+	body.referat .plusy-minusy {
+		grid-template-columns: 1fr;
+	}
+
+	body.referat .spis ol {
+		columns: 1;
+	}
+
+	body.referat .wiersz {
+		grid-template-columns: 90px 1fr 52px;
+		gap: 6px;
+	}
+}
+
+body.referat a.wybor {
+	color: white;
+}
+
+
+/* ===================== STRONA GŁÓWNA (index.html) =====================
+   Wszystkie style są ograniczone do body.index, więc nie wpływają
+   na referat.html ani komputer.html. */
+
+body.index * { box-sizing: border-box; }
+
+body.index {
+	margin: 0;
+	color: #131B2B;
+	line-height: 1.6;
+}
+
+body.index #header {
+	padding: 18px 12px 14px;
+}
+
+body.index #header h1 {
+	margin: 8px 0 4px;
+}
+
+body.index #header p {
+	margin: 4px 0 10px;
+}
+
+body.index #header nav {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 6px 24px;
+}
+
+body.index a {
+	color: #2F4A63;
+}
+
+body.index a.wybor {
+	color: white;
+}
+
+body.index main {
+	width: min(1100px, calc(100% - 32px));
+	margin: 30px auto;
+	padding: 0;
+}
+
+body.index h2 {
+	margin: 40px 0 12px;
+	padding-bottom: 6px;
+	border-bottom: 3px solid #2F4A63;
+}
+
+body.index h3 {
+	margin: 12px 0 6px;
+	color: #2F4A63;
+}
+
+body.index section {
+	scroll-margin-top: 12px;
+}
+
+body.index .lead {
+	font-size: 1.15em;
+	padding: 14px 18px;
+	background-color: #E2FFF4;
+	border-left: 4px solid #2F4A63;
+}
+
+body.index .podpis {
+	font-size: 0.9em;
+	margin-top: 6px;
+}
+
+/* Kafelki ze zwycięzcami */
+body.index .kafelki {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+	gap: 14px;
+}
+
+body.index .kafelek {
+	background-color: #E2FFF4;
+	border: 2px solid #131B2B;
+	padding: 14px 12px;
+	text-align: center;
+}
+
+body.index .kafelek strong {
+	display: block;
+	font-size: 1.2em;
+	color: #2F4A63;
+	margin-bottom: 4px;
+}
+
+/* Tabela porównawcza */
+body.index .tabela-przewijana {
+	overflow-x: auto;
+}
+
+body.index .tabela-przewijana table {
+	min-width: 780px;
+	border: 2px solid #131B2B;
+}
+
+body.index .tabela-przewijana th {
+	padding: 10px 8px;
+	background-color: #2F4A63;
+	color: white;
+}
+
+body.index .tabela-przewijana td {
+	padding: 10px 12px;
+	background-color: #E2FFF4;
+}
+
+body.index .tabela-przewijana tbody tr:nth-child(even) td {
+	background-color: #D6F2E6;
+}
+
+body.index .tabela-przewijana tbody tr:hover td {
+	background-color: #C4E8D8;
+}
+
+body.index .tabela-przewijana th:first-child,
+body.index .tabela-przewijana td:first-child {
+	position: sticky;
+	left: 0;
+	width: 16%;
+}
+
+/* Podium */
+body.index #podium {
+	width: min(720px, 100%);
+}
+
+body.index #podium td {
+	width: 33.33%;
+	padding: 8px;
+	vertical-align: bottom;
+}
+
+body.index #podium img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	margin: 0 auto;
+}
+
+body.index .szary,
+body.index .szary-top {
+	background-color: #2F4A63;
+	color: white;
+	border-color: #131B2B;
+}
+
+/* Czerwone przyciski w kartach */
+body.index .przyciski {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 16px;
+}
+
+body.index .karta {
+	background-color: #E2FFF4;
+	border: 2px solid #131B2B;
+	padding: 4px 18px 18px;
+	text-align: center;
+}
+
+body.index a.big-red-button {
+	display: block;
+	width: 240px;
+	margin: 20px auto 22px;
+}
+
+body.index #footer {
+	margin-top: 40px;
+	padding: 8px 12px;
+}
+
+@media (max-width: 700px) {
+	body.index main {
+		width: calc(100% - 20px);
+		margin: 20px auto;
+	}
+
+	body.index .przyciski {
+		grid-template-columns: 1fr;
+	}
+
+	body.index .szary-top {
+		font-size: 56px;
+		height: 50px;
+	}
+
+	body.index #podium td {
+		padding: 4px;
+	}
+}
