@@ -753,3 +753,9 @@ body.komputer #footer {
     max-width: 100%;
     height: 100%;
 }
+#zdj_komputera {
+	background-image: URL("komputer-zmniejszony.png");
+	background-position: right;
+	background-repeat: no-repeat;
+	background-size: 30%;
+}
